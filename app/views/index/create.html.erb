@@ -1,0 +1,10 @@
+<h1>Importador de vendas</h1>
+
+<%form_with url: '/uploads', local: true, multipart: true do |form|%>
+  <%= form.file_field :file %>
+  <%= form.submit "Enviar" %>
+<%end%>
+
+<% if @total%>
+    <h2>Total Bruto: <%= @total %></h2>
+<% end %>
